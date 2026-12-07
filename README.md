@@ -5,9 +5,7 @@
   <br><a href="https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=175s">Main menu · 2:55</a>
 </p>
 
-Madtricks is a Matrix-inspired 2D action platformer powered by a custom C++ game engine developed on top of an existing framework to handle graphics rendering, entity management, physics, and core gameplay systems.
-
-Visual assets were sourced from various third-party creators and integrated to create a dystopian, cyberpunk-inspired atmosphere. The game features real-time combat, enemy AI, parallax scrolling, and an interactive level editor.
+A Matrix-inspired 2D action platformer built in C++ featuring real-time combat, game physics, enemy AI, parallax rendering and a custom level editor.
 
 **[Game Trailer](https://www.youtube.com/watch?v=uxyY3slVz1I) · [Full Gameplay Demo](https://www.youtube.com/watch?v=gv8F2ma3BDQ) · [Development Demo](https://www.youtube.com/watch?v=PO31i5wJRQc)**
 
