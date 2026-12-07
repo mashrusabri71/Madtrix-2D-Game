@@ -17,7 +17,7 @@ The engineering objective was to build a complete game around a reusable framewo
 
 ## Gameplay showcase
 
-All images below are authentic frames from the original full project presentation, not generated artwork. Click an image to view the full frame or its timestamp to watch the corresponding footage.
+
 
 <p align="center">
   <a href="assets/screenshots/gameplay/12-city-level.png"><img src="assets/screenshots/gameplay/12-city-level.png" alt="Layered city environment in Madtricks" width="640"></a>
@@ -27,7 +27,7 @@ All images below are authentic frames from the original full project presentatio
 
 ### Platforming and level design
 
-The gameplay scenes demonstrate platform traversal, level geometry and the game's rendering and movement systems.
+The gameplay scenes demonstrate platform traversal, level geometry, and the game's rendering and movement systems.
 
 | | |
 | :---: | :---: |
