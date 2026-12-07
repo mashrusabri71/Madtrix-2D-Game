@@ -76,6 +76,6 @@ Click any timestamp to jump to the corresponding scene in the full gameplay demo
 
 ## Credits
 
-Developed collaboratively by **Mashrur Rashid**, Tozamel Hossin Tamal, Jubaer Ahmed Bhuiyan and Mohammad Afridi. Built on a framework by David Churchill, using third-party libraries and artwork.
+Developed collaboratively by **Mashrur Rashid**, Tozamel Hossin Tamal, Jubaer Ahmed Bhuiyan and Mohammad Afridi.
 
 This repository showcases the game and its technical features. Source code and playable binaries are not included.
