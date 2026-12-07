@@ -21,6 +21,29 @@ A Matrix-inspired 2D action platformer developed in C++ using SFML, with a compo
 | Level geometry | [0:50](https://www.youtube.com/watch?v=uxyY3slVz1I&t=50s) |
 | Game-over screen | [0:55](https://www.youtube.com/watch?v=uxyY3slVz1I&t=55s) |
 
+## Full presentation — engineering walkthrough
+
+The original 29-minute presentation shows gameplay and the developer tools in action. The following timestamps correspond to verified frames from the presentation.
+
+| Feature | Video timestamp |
+| --- | --- |
+| Main menu | [2:55](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=175s) |
+| Overworld level selection | [3:15](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=195s) |
+| Options and control scheme | [3:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=220s) |
+| Editor level selection | [6:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=365s) |
+| Editor properties panel | [5:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=300s) |
+| Editor asset palette | [5:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=310s) |
+| Vertical platform layout | [0:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=5s) |
+| Stairs and level traversal | [0:35](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=35s) |
+| Visible debug bounding boxes | [8:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=480s) |
+| In-game debug panel | [9:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=540s) |
+| Upper platform traversal | [12:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=760s) |
+| Layered city environment | [14:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=870s) |
+| Staircase and platform geometry | [21:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1290s) |
+| Editor asset selection | [23:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1390s) |
+| Editor settings panel | [24:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1450s) |
+| Game-over screen | [1:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=100s) |
+
 ## Project overview
 
 Players navigate a dystopian world, fight enemies, collect power-ups and unlock new levels. The project combines a custom gameplay framework with developer-facing editing tools to support interactive level design and game progression.
