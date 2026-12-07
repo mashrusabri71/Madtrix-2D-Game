@@ -1,14 +1,80 @@
 # Madtricks | 2D Action Platformer
 
-A Matrix-inspired 2D action platformer developed in C++ using SFML, with a component-based game architecture, real-time collision handling, combat mechanics and an integrated Dear ImGui level editor.
+<p align="center">
+  <img src="assets/screenshots/interface/01-main-menu.png" alt="Madtricks main menu from the original game presentation" width="640">
+</p>
 
-`C++20` · `SFML` · `Dear ImGui` · `OpenGL` · `Make` · `Git`
+<p align="center"><strong>C++20 · SFML · Dear ImGui · OpenGL · Make · Git</strong></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=uxyY3slVz1I"><strong>Game trailer</strong></a> · <a href="https://www.youtube.com/watch?v=gv8F2ma3BDQ"><strong>Full project presentation</strong></a> · <a href="https://www.youtube.com/watch?v=PO31i5wJRQc">Development demo</a></p>
 
 **Memorial University of Newfoundland · COMP 4300 (Game Programming) · December 2023 · Four-person team project**
 
-## Gameplay demonstrations
+## Project overview
 
-[Watch the original game trailer](https://www.youtube.com/watch?v=uxyY3slVz1I) · [Final project presentation](https://www.youtube.com/watch?v=gv8F2ma3BDQ) · [Development demo](https://www.youtube.com/watch?v=PO31i5wJRQc)
+Madtricks is a Matrix-inspired 2D action platformer developed in C++ using SFML. Players navigate a dystopian world, fight enemies, collect power-ups and unlock new levels. The project combines a component-based gameplay framework, real-time physics and collision handling, sprite animation, enemy behavior, and a Dear ImGui level editor.
+
+The engineering objective was to build a complete game around a reusable framework rather than relying on a prebuilt game engine such as Unity or Unreal.
+
+## Gameplay showcase
+
+All images below are authentic frames from the original full project presentation, not generated artwork. Click an image to view the full frame or its timestamp to watch the corresponding footage.
+
+<p align="center">
+  <a href="assets/screenshots/gameplay/12-city-level.png"><img src="assets/screenshots/gameplay/12-city-level.png" alt="Layered city environment in Madtricks" width="640"></a>
+</p>
+
+**Layered city environment** · [14:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=870s)
+
+### Platforming and level design
+
+The gameplay scenes demonstrate platform traversal, level geometry and the game's rendering and movement systems.
+
+| | |
+| :---: | :---: |
+| [![Vertical platforming](assets/screenshots/gameplay/07-vertical-platforming.png)](assets/screenshots/gameplay/07-vertical-platforming.png)<br>**Vertical platforming** · [0:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=5s) | [![Level traversal](assets/screenshots/gameplay/08-level-traversal.png)](assets/screenshots/gameplay/08-level-traversal.png)<br>**Level traversal** · [0:35](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=35s) |
+| [![Upper platform traversal](assets/screenshots/gameplay/11-upper-platform.png)](assets/screenshots/gameplay/11-upper-platform.png)<br>**Upper platform traversal** · [12:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=760s) | [![Staircase and platform geometry](assets/screenshots/gameplay/13-staircase.png)](assets/screenshots/gameplay/13-staircase.png)<br>**Staircase and platform geometry** · [21:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1290s) |
+
+
+### Custom level editor
+
+The Dear ImGui-based editor supports level selection, asset placement, and configurable entity properties. These screenshots show the original development tools in use.
+
+| | |
+| :---: | :---: |
+| [![Level selection](assets/screenshots/editor/04-editor-level-select.png)](assets/screenshots/editor/04-editor-level-select.png)<br>**Level selection** · [6:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=365s) | [![Entity properties](assets/screenshots/editor/05-editor-properties.png)](assets/screenshots/editor/05-editor-properties.png)<br>**Entity properties** · [5:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=300s) |
+| [![Asset palette](assets/screenshots/editor/06-editor-asset-palette.png)](assets/screenshots/editor/06-editor-asset-palette.png)<br>**Asset palette** · [5:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=310s) | [![Editor settings](assets/screenshots/editor/15-editor-settings.png)](assets/screenshots/editor/15-editor-settings.png)<br>**Editor settings** · [24:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1450s) |
+
+
+<details>
+<summary>Additional editor screenshot</summary>
+
+[![Editor asset selection](assets/screenshots/editor/14-editor-palette.png)](assets/screenshots/editor/14-editor-palette.png)<br>**Editor asset selection** · [23:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1390s)
+
+</details>
+
+### Physics and debugging
+
+Collision-bound visualization and the runtime debug interface provide visibility into gameplay geometry and scene state.
+
+| | |
+| :---: | :---: |
+| [![Visible collision bounds](assets/screenshots/debugging/09-debug-bounds.png)](assets/screenshots/debugging/09-debug-bounds.png)<br>**Visible collision bounds** · [8:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=480s) | [![In-game debug panel](assets/screenshots/debugging/10-debug-panel.png)](assets/screenshots/debugging/10-debug-panel.png)<br>**In-game debug panel** · [9:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=540s) |
+
+
+### Game interface and progression
+
+The game includes an overworld, options and control settings, and game-over state.
+
+| | |
+| :---: | :---: |
+| [![Overworld level selection](assets/screenshots/interface/02-overworld.png)](assets/screenshots/interface/02-overworld.png)<br>**Overworld level selection** · [3:15](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=195s) | [![Options and control scheme](assets/screenshots/interface/03-options.png)](assets/screenshots/interface/03-options.png)<br>**Options and control scheme** · [3:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=220s) |
+| [![Game-over screen](assets/screenshots/interface/16-game-over.png)](assets/screenshots/interface/16-game-over.png)<br>**Game-over screen** · [1:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=100s) |  |
+
+
+[Main menu footage](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=175s) · [Watch full presentation](https://www.youtube.com/watch?v=gv8F2ma3BDQ)
+
+<details>
+<summary>Quick trailer feature index</summary>
 
 | Feature | Original trailer |
 | --- | --- |
@@ -21,34 +87,7 @@ A Matrix-inspired 2D action platformer developed in C++ using SFML, with a compo
 | Level geometry | [0:50](https://www.youtube.com/watch?v=uxyY3slVz1I&t=50s) |
 | Game-over screen | [0:55](https://www.youtube.com/watch?v=uxyY3slVz1I&t=55s) |
 
-## Full presentation — engineering walkthrough
-
-The original 29-minute presentation shows gameplay and the developer tools in action. The following timestamps correspond to verified frames from the presentation.
-
-| Feature | Video timestamp |
-| --- | --- |
-| Main menu | [2:55](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=175s) |
-| Overworld level selection | [3:15](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=195s) |
-| Options and control scheme | [3:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=220s) |
-| Editor level selection | [6:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=365s) |
-| Editor properties panel | [5:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=300s) |
-| Editor asset palette | [5:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=310s) |
-| Vertical platform layout | [0:05](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=5s) |
-| Stairs and level traversal | [0:35](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=35s) |
-| Visible debug bounding boxes | [8:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=480s) |
-| In-game debug panel | [9:00](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=540s) |
-| Upper platform traversal | [12:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=760s) |
-| Layered city environment | [14:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=870s) |
-| Staircase and platform geometry | [21:30](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1290s) |
-| Editor asset selection | [23:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1390s) |
-| Editor settings panel | [24:10](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=1450s) |
-| Game-over screen | [1:40](https://www.youtube.com/watch?v=gv8F2ma3BDQ&t=100s) |
-
-## Project overview
-
-Players navigate a dystopian world, fight enemies, collect power-ups and unlock new levels. The project combines a custom gameplay framework with developer-facing editing tools to support interactive level design and game progression.
-
-The engineering objective was to build a complete game around a reusable, component-based framework rather than relying on a prebuilt game engine such as Unity or Unreal.
+</details>
 
 ## Technical highlights
 
